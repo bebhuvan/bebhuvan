@@ -9,6 +9,7 @@ story: "Nehru's letters to Indira still destroy me every time"
 order: 2
 kind: "library"
 image: /project-images/paper-lanterns.webp
+featured: true
 ---
 
 Named after the idea that old words can still light up the dark.

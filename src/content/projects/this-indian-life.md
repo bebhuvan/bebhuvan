@@ -9,6 +9,7 @@ story: "India isn't one country — it's many, wearing a single name"
 order: 5
 kind: "numbers"
 image: /project-images/this-indian-life.webp
+featured: true
 ---
 
 One person digging numbers out of bad government PDFs and writing the explainer that should already exist, across the economy, people, health, energy, society and climate.
