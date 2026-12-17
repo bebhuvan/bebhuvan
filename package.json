@@ -12,14 +12,14 @@
     "previews": "node scripts/link-previews.mjs"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.3",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/host-grotesk": "^5.3.0",
     "@fontsource-variable/source-serif-4": "^5.3.1",
     "@fontsource/host-grotesk": "5.3.0",
     "@fontsource/source-serif-4": "5.3.0",
-    "astro": "^7.3.8",
+    "astro": "^7.5.2",
     "hast-util-to-html": "^9.0.5",
     "hastscript": "^9.0.1",
     "rss-parser": "^3.13.0",
@@ -28,6 +28,6 @@
   },
   "devDependencies": {
     "lightningcss": "^1.33.0",
-    "wrangler": "^4.151.1"
+    "wrangler": "^4.175.0"
   }
 }
