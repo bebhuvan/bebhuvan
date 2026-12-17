@@ -4,7 +4,7 @@ My personal website: long essays, short notes and links, the small websites I bu
 
 **Live site:** [bebhuvan.com](https://bebhuvan.com)
 
-The design is *Contributor on the grid* (October 2026): a 12-column grid with numbered sections on ink rules, Host Grotesk for headlines and labels, Source Serif 4 for everything read at length, margin notes in their own columns beside the text, and one flame accent. White ground, no dark mode, no cookies, no trackers and no client-side JavaScript.
+The design is *Contributor on the grid* (October 2026): a 12-column grid with numbered sections on ink rules, Host Grotesk for headlines and labels, Source Serif 4 for everything read at length, margin notes in their own columns beside the text, and one flame accent. A white ground by default, with a dark mode that follows the reader's system setting and a switch in the header to override it. No cookies, no trackers, and the only JavaScript is the few lines behind that switch.
 
 The notes are a commonplace book that used to live at rabbitholes.garden. All of it moved here in October 2026 with the same slugs.
 
