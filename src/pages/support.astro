@@ -4,14 +4,21 @@
 import Base from '../layouts/Base.astro';
 import Invite from '../components/Invite.astro';
 import { SITE } from '../utils/site';
+
+// Open source tools with a public repository. Swap a link for the tool's own site when it has one.
+const tools = [
+  { name: 'Yawp', what: 'Voice typing for Linux and Android. Hold a key, speak, let go, and your words are typed where your cursor is. Your voice never leaves your device.', link: 'https://github.com/bebhuvan/yawp' },
+  { name: 'Kruthi', what: 'A fast, native e-book reader, built from scratch without a web browser hiding inside it.', link: 'https://github.com/bebhuvan/vellum' },
+  { name: 'Keel', what: 'A calm control panel for an Omarchy Linux laptop: how the machine is doing, in plain words.', link: 'https://github.com/bebhuvan/keel' },
+];
 ---
 <Base title="Support my work" description="Bhuvan digitizes old Indian books, letters, diaries and public data, and pays for it out of his own pocket. Why he does it, and how to help." crumbs={[['Support', '/support/']]}>
   <header class="g phead">
     <span class="lbl ink">Support</span>
     <div class="tt">
-      <h1>Help me put old books, letters and data back in the open. <span>Yes, this feels a bit like begging.</span></h1>
+      <h1>Help me put old books, letters and data back in the open. <span>I’ve been a taker all my life. This is me trying to give back.</span></h1>
       <p>I digitize historical Indian books, letters, diaries and documents, and pay for all of it from my own pocket. If the work has been useful to you, you can help pay for it.</p>
-      <div class="give">{SITE.support ? <a class="btn" href={SITE.support}>Support my work ↗</a> : <span class="btn ghost">Payment link goes here</span>}</div>
+      <div class="give"><a class="btn" href={SITE.support}>Support my work ↗</a></div>
     </div>
   </header>
   <section class="g nowpage" aria-label="Why I do this">
@@ -28,7 +35,19 @@ import { SITE } from '../utils/site';
         <p>Thank you so much for reading this far, and thank you for checking out my work.</p>
       </div>
       <p class="sig">— B., Bangalore</p>
-      {SITE.support && <div class="give"><a class="btn" href={SITE.support}>Support my work ↗</a></div>}
+      <div class="give"><a class="btn" href={SITE.support}>Support my work ↗</a></div>
+    </div>
+  </section>
+  <section class="g group" aria-labelledby="h-tools">
+    <div class="gl"><h2 id="h-tools"><b>Open source tools</b></h2><span class="dek">I also build small tools for dictation, reading and so on. They’re free, and still being worked on.</span></div>
+    <div class="gt">
+      {tools.map((t) => (
+        <div class="prow">
+          <h3><a href={t.link}>{t.name}</a></h3>
+          <p class="desc">{t.what}</p>
+          <a class="url" href={t.link}>GitHub ↗</a>
+        </div>
+      ))}
     </div>
   </section>
   <Invite />

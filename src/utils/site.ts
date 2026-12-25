@@ -17,7 +17,7 @@ export const SITE = {
   handle: '@bebhuvan',
   linkedin: 'https://www.linkedin.com/in/bebhuvan/',
   substack: 'https://bhuvan.substack.com/',
-  support: '', // the payment page; /support/ shows a placeholder until this is set
+  support: 'https://buymeacoffee.com/bebhuvan',
 };
 
 const byDate = <T extends { data: { publishDate?: Date; date?: Date } }>(a: T, b: T) =>
