@@ -514,6 +514,7 @@ img { display: block; max-width: 100%; height: auto; }
 .pull::after { content: '”'; color: var(--flame); font-weight: 700; }
 
 /* ---------------- now ---------------- */
+.phead .give, .nowpage .give { margin-top: 26px; font: inherit; }
 .nowpage { padding-bottom: 40px; }
 .nowpage .letter { grid-column: 4 / 11; }
 .nowpage .txt { font: 400 1.32rem/1.6 var(--serif); }

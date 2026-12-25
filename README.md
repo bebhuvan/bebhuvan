@@ -122,6 +122,8 @@ migration/            the Worker that redirects rabbitholes.garden here
 .pages.yml            Pages CMS setup
 ```
 
+The support page is `src/pages/support.astro`; its payment address is `support` in `src/utils/site.ts`.
+
 ## Built with
 
 [Astro](https://astro.build) 7 (static output, Markdown content collections on the unified remark/rehype pipeline), `@astrojs/sitemap`, `@astrojs/rss`, Sharp for images, Satori for the note cards, and Wrangler for deploys.

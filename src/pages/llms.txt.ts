@@ -27,6 +27,7 @@ export function GET() {
     '## Optional',
     '',
     `- [Now](${u('/now/')}): what he is doing at the moment`,
+    `- [Support](${u('/support/')}): why he digitizes old books, letters and data, and how to help pay for it`,
     `- [Books](${u('/books/')}): ${books.length} books, with notes`,
     ...books.map((b) => `- [${smart(b.data.title)} by ${b.data.author}](${u(bookHref(b))})`),
     `- [Topics](${u('/topics/')}): ${topics.slice(0, 20).map((t) => `[${t.tag}](${u(topicHref(t.tag))})`).join(', ')}`,
