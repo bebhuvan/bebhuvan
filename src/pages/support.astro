@@ -7,7 +7,7 @@ import { SITE } from '../utils/site';
 
 // Open source tools with a public repository. Swap a link for the tool's own site when it has one.
 const tools = [
-  { name: 'Yawp', what: 'Voice typing for Linux and Android. Hold a key, speak, let go, and your words are typed where your cursor is. Your voice never leaves your device.', link: 'https://github.com/bebhuvan/yawp' },
+  { name: 'Yawp', what: 'Voice typing for Linux and Android. Hold a key, speak, let go, and your words are typed where your cursor is. Your voice never leaves your device.', link: 'https://bebhuvan.github.io/yawp/' },
   { name: 'Kruthi', what: 'A fast, native e-book reader, built from scratch without a web browser hiding inside it.', link: 'https://github.com/bebhuvan/vellum' },
   { name: 'Keel', what: 'A calm control panel for an Omarchy Linux laptop: how the machine is doing, in plain words.', link: 'https://github.com/bebhuvan/keel' },
 ];
@@ -45,7 +45,7 @@ const tools = [
         <div class="prow">
           <h3><a href={t.link}>{t.name}</a></h3>
           <p class="desc">{t.what}</p>
-          <a class="url" href={t.link}>GitHub ↗</a>
+          <a class="url" href={t.link}>{t.link.startsWith('https://github.com/') ? 'GitHub' : 'Website'} ↗</a>
         </div>
       ))}
     </div>
