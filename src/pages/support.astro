@@ -5,11 +5,11 @@ import Base from '../layouts/Base.astro';
 import Invite from '../components/Invite.astro';
 import { SITE } from '../utils/site';
 
-// Open source tools with a public repository. Swap a link for the tool's own site when it has one.
+// Small apps, each linked to its own site. Death by Books is not open source; the other two are.
 const tools = [
   { name: 'Yawp', what: 'Voice typing for Linux and Android. Hold a key, speak, let go, and your words are typed where your cursor is. Your voice never leaves your device.', link: 'https://bebhuvan.github.io/yawp/' },
-  { name: 'Kruthi', what: 'A fast, native e-book reader, built from scratch without a web browser hiding inside it.', link: 'https://github.com/bebhuvan/vellum' },
-  { name: 'Keel', what: 'A calm control panel for an Omarchy Linux laptop: how the machine is doing, in plain words.', link: 'https://github.com/bebhuvan/keel' },
+  { name: 'Kruthi', what: 'A beautiful e-book reader for Linux, Windows and Mac, in English and Kannada. Your books and notes stay on your computer.', link: 'https://bebhuvan.github.io/kruthi/' },
+  { name: 'Death by Books', what: 'An app for reading the classics. When you get stuck, tap a passage and an AI reading buddy explains it.', link: 'https://deathbybooks.org/' },
 ];
 ---
 <Base title="Support my work" description="Bhuvan digitizes old Indian books, letters, diaries and public data, and pays for it out of his own pocket. Why he does it, and how to help." crumbs={[['Support', '/support/']]}>
@@ -39,13 +39,13 @@ const tools = [
     </div>
   </section>
   <section class="g group" aria-labelledby="h-tools">
-    <div class="gl"><h2 id="h-tools"><b>Open source tools</b></h2><span class="dek">I also build small tools for dictation, reading and so on. They’re free, and still being worked on.</span></div>
+    <div class="gl"><h2 id="h-tools"><b>Apps and tools</b></h2><span class="dek">I also build small apps for dictation, reading and so on. Most are open source, and all are still being worked on.</span></div>
     <div class="gt">
       {tools.map((t) => (
         <div class="prow">
           <h3><a href={t.link}>{t.name}</a></h3>
           <p class="desc">{t.what}</p>
-          <a class="url" href={t.link}>{t.link.startsWith('https://github.com/') ? 'GitHub' : 'Website'} ↗</a>
+          <a class="url" href={t.link}>Website ↗</a>
         </div>
       ))}
     </div>
