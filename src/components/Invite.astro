@@ -11,7 +11,7 @@ const onSupport = Astro.url.pathname.startsWith('/support');
     <div class="colh"><span>{num && <span class="num" style="color:inherit">{num}</span>}{onSupport ? 'Collaborators wanted' : 'Help wanted'}</span></div>
     {onSupport
       ? <h2 id="collab-h">I build all of this alone, on evenings and weekends. <span>Come and build some of it with me.</span></h2>
-      : <h2 id="collab-h">I build all of this alone and pay for it myself. <span>Lend a hand, or help with the costs.</span></h2>}
+      : <h2 id="collab-h">I build all of this alone and pay for it myself. <span>Lend a hand.</span></h2>}
     <div class="rest">
       <p>Every one of these needs more hands than mine. A few places to start:</p>
       <ol>
