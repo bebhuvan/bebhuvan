@@ -176,6 +176,8 @@ img { display: block; max-width: 100%; height: auto; }
 .invite ol { margin: 0 0 26px; padding: 0; list-style: none; counter-reset: c; border-top: 1px solid var(--invite-rule); }
 .invite li { counter-increment: c; padding: 9px 0; border-bottom: 1px solid var(--invite-rule); display: grid; grid-template-columns: 2.2em 1fr; font: 400 1.04rem/1.4 var(--serif); }
 .invite li::before { content: counter(c, decimal-leading-zero); font: 500 .9rem/1.6 var(--sans); font-variant-numeric: tabular-nums; }
+.invite .acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.invite .acts .btn { margin: 0; }
 .btn { display: inline-block; background: var(--ink); color: var(--paper); padding: 12px 18px; font-weight: 500; font-size: .95rem; transition: background .2s; }
 .btn:hover { background: var(--btn-hover); }
 .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); margin-left: 8px; }

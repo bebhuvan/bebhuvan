@@ -1,13 +1,17 @@
 ---
-// The one solid field of flame: a call for collaborators, on the home and projects pages.
+// The one solid field of flame: a call for help (hands or money), on the home, projects and support
+// pages. The support page already asks for money, so there it only asks for collaborators.
 import { SITE } from '../utils/site';
 interface Props { num?: string }
 const { num } = Astro.props;
+const onSupport = Astro.url.pathname.startsWith('/support');
 ---
 <section class="invite" id="collaborate" aria-labelledby="collab-h">
   <div class="g">
-    <div class="colh"><span>{num && <span class="num" style="color:inherit">{num}</span>}Collaborators wanted</span></div>
-    <h2 id="collab-h">I build all of this alone, on evenings and weekends. <span>Come and build some of it with me.</span></h2>
+    <div class="colh"><span>{num && <span class="num" style="color:inherit">{num}</span>}{onSupport ? 'Collaborators wanted' : 'Help wanted'}</span></div>
+    {onSupport
+      ? <h2 id="collab-h">I build all of this alone, on evenings and weekends. <span>Come and build some of it with me.</span></h2>
+      : <h2 id="collab-h">I build all of this alone and pay for it myself. <span>Lend a hand, or help with the costs.</span></h2>}
     <div class="rest">
       <p>Every one of these needs more hands than mine. A few places to start:</p>
       <ol>
@@ -15,7 +19,11 @@ const { num } = Astro.props;
         <li>People who know where rare Indian books and letters are hiding</li>
         <li>Designers and developers who like small, careful websites</li>
       </ol>
-      <a class="btn" href={SITE.github} rel="me">github.com/bebhuvan ↗</a><a class="btn ghost" href={SITE.twitter}>Write to me</a>
+      <div class="acts">
+        {!onSupport && <a class="btn" href="/support/">Support my work</a>}
+        <a class:list={['btn', { ghost: !onSupport }]} href={SITE.github} rel="me">GitHub ↗</a>
+        <a class="btn ghost" href={SITE.twitter}>Write to me</a>
+      </div>
     </div>
   </div>
 </section>
