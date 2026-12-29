@@ -13,11 +13,12 @@ const onSupport = Astro.url.pathname.startsWith('/support');
       ? <h2 id="collab-h">I build all of this alone, on evenings and weekends. <span>Come and build some of it with me.</span></h2>
       : <h2 id="collab-h">I build all of this alone and pay for it myself. <span>Lend a hand.</span></h2>}
     <div class="rest">
-      <p>Every one of these needs more hands than mine. A few places to start:</p>
+      <p>All of this needs more than one pair of hands. You can:</p>
       <ol>
-        <li>Readers of Kannada, Tamil, Hindi or Sanskrit to proof old books</li>
-        <li>People who know where rare Indian books and letters are hiding</li>
-        <li>Designers and developers who like small, careful websites</li>
+        <li>Proofread old books in Kannada, Tamil, Hindi or Sanskrit</li>
+        <li>Tell me where rare Indian books and letters are hiding</li>
+        <li>Design or build small, careful websites with me</li>
+        {!onSupport && <li>Help pay to digitize more books and letters</li>}
       </ol>
       <div class="acts">
         {!onSupport && <a class="btn" href="/support/">Support my work</a>}
