@@ -18,7 +18,7 @@ export const SITE = {
   linkedin: 'https://www.linkedin.com/in/bebhuvan/',
   substack: 'https://bhuvan.substack.com/',
   support: 'https://buymeacoffee.com/bebhuvan',
-  supportIndia: 'https://rzp.io/rzp/bhuvan',
+  supportIndia: 'https://razorpay.me/@bebhuvan',
 };
 
 const byDate = <T extends { data: { publishDate?: Date; date?: Date } }>(a: T, b: T) =>
