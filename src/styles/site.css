@@ -517,6 +517,8 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* ---------------- now ---------------- */
 .phead .give, .nowpage .give { margin-top: 26px; font: inherit; }
+.upi { display: flex; align-items: center; gap: 18px; margin-top: 26px; font-size: .95rem; color: var(--soft); }
+.upi img { flex: none; box-shadow: 0 0 0 1px var(--rule); }
 .nowpage { padding-bottom: 40px; }
 .nowpage .letter { grid-column: 4 / 11; }
 .nowpage .txt { font: 400 1.32rem/1.6 var(--serif); }
