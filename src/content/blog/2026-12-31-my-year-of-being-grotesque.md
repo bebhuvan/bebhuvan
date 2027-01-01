@@ -33,7 +33,7 @@ There's been a lot of debate about whether AI is showing up in the productivity 
 
 [Project Akshara](https://akshara.ink) is my solo attempt to create a small Project Gutenberg for India. It was born out of frustration that India, despite such a rich history, doesn't have a project that makes its public domain books easily and freely accessible to everyone. The scans exist on the Internet Archive and elsewhere. I extract the text and make it readable.
 
-I started in 2025, and in the first year I managed fewer than 25 books. I'm now at 96 books and 36,688 pages, with 83 of them live.
+I started in 2025, and in the first year I managed fewer than 25 books. I'm now at 96 books and 36,688 pages.
 
 This is from *Govinda Samanta*, a novel about Bengali village life that [Lal Behari Day](https://en.wikipedia.org/wiki/Lal_Behari_Dey) published in 1874:
 
@@ -43,7 +43,7 @@ This is from *Govinda Samanta*, a novel about Bengali village life that [Lal Beh
 
 [Paper Lanterns](https://paperlanterns.ink) does the same for letters, and was inspired by Shaun Usher's [Letters of Note](https://news.lettersofnote.com). Most letters by famous people were written for one person, or at best a few. That makes them more intimate, more honest, looser and more unstructured than the books the same people wrote. In the first year I digitized four or five collections. There are now 125, with more than 20,000 letters.
 
-I also started on historical diaries, which are a window into all the things that were preoccupying these people. Ten are up, with 4,504 entries. Frankly, the scale scares me a little.
+I also started on historical diaries, which are a window into all the things that were preoccupying these people. Twenty-two volumes are up, with 7,065 entries. Frankly, the scale scares me a little.
 
 These are some of the most intimate, loving, thoughtful, funny, poignant and heartbreaking things written by some of the greatest people to ever walk the earth. There's so much wisdom and so much history in them that I can easily imagine a historian writing multiple books based on this material alone.
 
@@ -83,7 +83,7 @@ I think we're about to enter a golden age of historical and archival research. T
 
 Benjamin Breen used AI to find [a 1593 lawsuit against William Shakespeare](https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack) over a debt. An amateur astronomer used it to find [what might be a new planet](https://tech.yahoo.com/science/articles/amateur-astronomer-harnesses-ai-possible-110000178.html) in public NASA data.
 
-Or take an example from my own work. I happened to catch Venkatesh Parthasarathy's [talk at the Bangalore International Centre](https://bangalore.explocity.com/events-in-bangalore/south-indias-forgotten-decade-of-war-how-the-raj-was-born/) about his book, *The Carnatic Wars*, and he mentioned a man called [Ananda Ranga Pillai](https://en.wikipedia.org/wiki/Ananda_Ranga_Pillai). I'd never heard of him until then. Pillai was the chief dubash, or interpreter and broker, to [Dupleix](https://en.wikipedia.org/wiki/Joseph_Fran%C3%A7ois_Dupleix), the French governor of Pondicherry, and his diary runs from 1736 to 1761. I've just digitized all 12 volumes. They should soon be live on both Akshara and Paper Lanterns, where anyone can read them.
+Or take an example from my own work. I happened to catch Venkatesh Parthasarathy's [talk at the Bangalore International Centre](https://bangalore.explocity.com/events-in-bangalore/south-indias-forgotten-decade-of-war-how-the-raj-was-born/) about his book, *The Carnatic Wars*, and he mentioned a man called [Ananda Ranga Pillai](https://en.wikipedia.org/wiki/Ananda_Ranga_Pillai). I'd never heard of him until then. Pillai was the chief dubash, or interpreter and broker, to [Dupleix](https://en.wikipedia.org/wiki/Joseph_Fran%C3%A7ois_Dupleix), the French governor of Pondicherry, and his diary runs from 1736 to 1761. I've just digitized all 12 volumes, and now anyone can read them on [Akshara](https://akshara.ink/blog/ananda-ranga-pillai-diaries/) and [Paper Lanterns](https://paperlanterns.ink/journal/ananda-ranga-pillai-diaries/).
 
 Venkatesh also mentioned that he isn't a professional historian. I think that's the other thing AI will enable: the rise of amateur historians. Of course, it comes with all sorts of downsides, but when has gatekeeping ever been an unequivocal good?
 
