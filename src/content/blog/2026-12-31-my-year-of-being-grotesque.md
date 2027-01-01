@@ -59,7 +59,7 @@ If you're wondering whether the text is any good, the newest models are much bet
 
 The most ambitious thing I took on this year was [OpenIndica](https://indica.akshara.ink), a mega project to digitize the documents on the Sansad portal, along with gazettes, commission reports and other government records scattered all over the place. A lot of them are shoddy, horribly scanned documents that are a nightmare for scholars, researchers and amateurs with an interest in history, politics and current affairs.
 
-I'd been meaning to do this for a very, very long time, but the cost was prohibitive. All these projects run on vision language models, and I pay for them by saving a part of my salary. A typical book costs three to five dollars. That adds up. (If any of this has been useful to you, you can [chip in here](https://bebhuvan.com/support/).)
+I'd been meaning to do this for a very, very long time, but the cost was prohibitive. All these projects run on vision language models, and I pay for them myself. A typical book costs three to five dollars. That adds up.
 
 Then in December, Meta launched [Muse Ember 1.1](https://research.meta.ai/blog/muse-ember-1-1), and Mark Zuckerberg was generous enough to make it free for a week. Like any self-respecting Indian, I squeezed every last drop out of it.
 
@@ -184,3 +184,7 @@ I find it very hard to take solace in the idea that we've seen worse and always 
 The only thing that gives me solace is my long-held belief that humans are incompetent at being incompetent, and we might just muddle through this one as well.
 
 And with that, happy new year.
+
+---
+
+**P.S.** Akshara, Paper Lanterns and OpenIndica are free for everyone, and I pay for them by saving a part of my salary. If any of this has been useful to you, you can [chip in here](https://bebhuvan.com/support/).
